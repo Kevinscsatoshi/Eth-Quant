@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eth-quant"
+version = "0.1.0"
+description = "Real-time ETH monitoring and strategy toolkit"
+authors = [{name = "Eth Quant Team"}]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "websockets>=11.0",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "numpy>=1.24"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "black",
+    "mypy"
+]
+
+[project.scripts]
+eth-quant = "eth_quant.cli:main"
